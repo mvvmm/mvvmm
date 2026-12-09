@@ -9,7 +9,7 @@
 
 <p align="center"><img src="img/cloudflare-cloud.png" width="200" /></p>
 
-Building and maintaining Cloudflare's public-facing static sites, including [developers.cloudflare.com](https://developers.cloudflare.com), [blog.cloudflare.com](https://blog.cloudflare.com), [research.cloudflare.com](https://research.cloudflare.com), and more.
+Building and maintaining Cloudflare's public-facing static sites, including [www.cloudflare.com](https://www.cloudflare.com), [developers.cloudflare.com](https://developers.cloudflare.com), [blog.cloudflare.com](https://blog.cloudflare.com), [research.cloudflare.com](https://research.cloudflare.com), and more.
 
 ### Fibole
 
